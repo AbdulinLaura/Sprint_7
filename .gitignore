@@ -1,0 +1,9 @@
+venv/
+.idea/
+__pycache__/
+.pytest_cache/
+target/allure-report/
+# Если нужно пушить только результаты:
+# игнорируем все в target, кроме allure-results
+target/*
+!target/allure-results/
